@@ -1,7 +1,6 @@
-* Offline
-* Desktop, phone/tablet support
-* Support Android 4.x-current, iOS 8.x - current
-* Fit in 10Mb - to support older devices with smaller appcache storage 
+* Support Android 4.1-current, iOS 8.x - current
+* Fit in 10Mb 
+* Secure (SSL)
 
 Recording
 ---------
@@ -20,8 +19,10 @@ Recording
 * Lockable inputs:
 	* Stage
 	* Sex
+	* Number
 	* Date
 	* Location
+	* Comment
 * Species picker - simple input
 	* UK Master list (per taxon - scientific and a common name)
 	* Species listing second button to exit to full recording form
@@ -42,8 +43,8 @@ Sightings feed
 	* Duplicate
 * User sightings marked with icon
 * Offline usage store 50 most recent community sightings
-	  * Low rezolution images < 1k
-* Online show full rezolution images and unlimited latest sightings browse
+	  * Low resolution images < 1k
+* Online show full resolution images and unlimited latest sightings browse
 * *Allow commenting when signed in*
 * *Different feeds views: list, square images, long images list*
 * *Feed filtering, sorting*
